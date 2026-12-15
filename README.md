@@ -30,9 +30,7 @@ Material da AC1 (Avaliacao Continuada 1) de Logica de Programacao.
 
 ## Conteudo
 
-- `AC1 - Logica de Programacao.docx` (arquivo original do Google Drive)
-
-(Importacao do conteudo pendente: arquivo estava apenas na nuvem no OneDrive no momento da organizacao.)
+- `AC1 - Lógica de Programação.docx` (arquivo original importado do Google Drive)
 
 ## Tecnologias
 
